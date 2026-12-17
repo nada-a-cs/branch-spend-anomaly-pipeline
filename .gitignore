@@ -1,0 +1,43 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & Conda
+.venv/
+venv/
+env/
+.conda/
+
+# Environment variables, secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+
+# Local SQLite database & journal/WAL files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+logs/*.log
+*.log
+
+# Runtime batch directories & exported reports
+data/processed/*.csv
+data/incoming/*.csv
+*.xlsx
+*.parquet
+reports/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
